@@ -1,0 +1,196 @@
+AI Researcher Agent Report for 2026-12-07-12-30:
+
+The following are the insights about the papers and news:
+
+### Summary
+- [Why Personalized LLM Agents Fail at Implicit Preference Updates](https://arxiv.org/abs/2612.06323): This paper introduces a diagnostic framework to evaluate how personalized assistants infer user preferences based on implicit signals. It finds that while models can accurately honor explicit preferences, they struggle with implicit updates, performing significantly below chance.
+- [How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram](https://arxiv.org/abs/2612.06327): This study tests LLMs on decision analysis tasks, revealing that while they can perform well on single-step tasks, they struggle with multi-step integration, highlighting the need for improved specification and verification methods.
+- [SWO: Structured Workflow Optimization for Self-Improving AI Agents](https://arxiv.org/abs/2612.06334): This paper presents a framework for optimizing AI agent workflows to enhance self-improvement by structuring failure evidence and intervention spaces, leading to improved task success rates.
+- [OwnPI: Your Own Principal Investigator](https://arxiv.org/abs/2612.06341): OwnPI is a research agent designed to assist in scientific workflows, focusing on neuroscience, and aims to automate the research process from question formulation to manuscript preparation.
+- [Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages](https://arxiv.org/abs/2612.06345): This paper proposes a new measure for assessing model-language precision in process mining, demonstrating its effectiveness through empirical evaluations.
+- [TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](https://arxiv.org/abs/2612.06351): This work introduces TRACE-Bench to evaluate average treatment effect estimation in the presence of text covariates, revealing that generic LLM agents struggle compared to structured statistical estimators.
+- [Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents](https://arxiv.org/abs/2612.06375): Nomi-Mem proposes a memory organization framework inspired by human memory, achieving improved performance in associative memory tasks.
+- [Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction](https://arxiv.org/abs/2612.06379): This paper outlines a framework for interpreting machine learning models across four levels of intelligence, emphasizing the need for deeper understanding beyond recognition.
+- [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](https://arxiv.org/abs/2612.06384): This study presents JASCO, a framework for controlling error rates in online LLM judging without pre-deployment calibration data.
+- [Harness-Shift: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift](https://arxiv.org/abs/2612.06385): This paper introduces HARNESS-SHIFT, a method for revising decision rules in LLM agents to adapt to workflow shifts.
+- [Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories](https://arxiv.org/abs/2612.06387): This work proposes a method for optimizing prompts without labeled data by clustering execution trajectories.
+- [Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference](https://arxiv.org/abs/2612.06435): This paper presents ExpertScaler, a policy for optimizing the routing of tokens in Mixture-of-Experts models to improve efficiency.
+- [Mimicking Human Solving Techniques for the Rubik's Cube](https://arxiv.org/abs/2612.06477): This study introduces Kybos, a neural network trained to predict solutions for the Rubik's Cube, achieving high accuracy.
+- [Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models](https://arxiv.org/abs/2612.06494): This paper discusses a process for extracting temporal and procedural knowledge from clinical guidelines using LLMs.
+- [What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models](https://arxiv.org/abs/2612.06496): This study examines the limitations of model evaluation scores in the context of political questionnaires, highlighting the need for transparency in evaluations.
+- [Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System](https://arxiv.org/abs/2612.06546): This work investigates the use of tandem training to improve reasoning reliability in chess-playing LLMs.
+- [Foundation Modeling for Payment Intelligence](https://arxiv.org/abs/2612.06555): This paper reviews the potential of foundation models in payment intelligence, focusing on transaction data analysis.
+- [Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology](https://arxiv.org/abs/2612.06564): This study proposes BRYCE, a Bayesian model for clinical decision-making in oncology, comparing it with existing models.
+- [Calibrated Closed-Form Direct Knowledge Editing in Language Models](https://arxiv.org/abs/2612.06650): This paper discusses a method for editing language models without additional training runs.
+- [MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels](https://arxiv.org/abs/2612.06667): This study presents MeterPrint, a method for identifying LLM versions based on token usage patterns.
+- [Making Generative Protein Language Models Faster and Less Repetitive with Post-Training](https://arxiv.org/abs/2612.06694): This paper discusses techniques for improving the performance of generative protein language models.
+- [EBM: Evolving Belief Memory for Continual Learning Agents](https://arxiv.org/abs/2612.06712): This work introduces Evolving Belief Memory, a framework for continual learning in agents.
+- [Discovery Net: Aligning Incentives for Open, Cumulative AI Research](https://arxiv.org/abs/2612.06715): This paper proposes a peer-to-peer research graph for collaboration among AI research agents.
+- [AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories](https://arxiv.org/abs/2612.06724): This study presents AIX, a framework for extracting user intent from mobile UI interactions.
+- [AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](https://arxiv.org/abs/2612.06726): This paper introduces AWE-bench, a benchmark for evaluating LLM agents' ability to edit model weights.
+- [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732): This work presents a unified multimodal model that generates both text and images using continuous diffusion.
+- [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](https://arxiv.org/abs/2612.06756): This paper introduces a framework for co-evolving models and harnesses in long-horizon tasks.
+- [Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering](https://arxiv.org/abs/2612.06759): This study presents PRISM, a framework for mitigating fairness steering tax in LLMs.
+- [ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models](https://arxiv.org/abs/2612.06768): This work introduces ReLPO, a method for optimizing policies in autoregressive-diffusion models.
+- [Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction](https://arxiv.org/abs/2612.06780): This paper presents MSA-Evolver, a framework for optimizing protein conformation predictions.
+- [Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent](https://arxiv.org/abs/2612.06816): This study examines how step-limit leaderboards can misrepresent coding agent performance.
+- [Beyond Source Records: Benchmarking Memory Control in LLM Agents](https://arxiv.org/abs/2612.06827): This paper presents a benchmarking framework for evaluating memory control in LLM agents.
+- [One-Step LSTM Beam Prediction for Vehicular mmWave Links Using SUMO Mobility Traces](https://arxiv.org/abs/2612.06838): This study investigates the use of LSTM for predicting beam updates in vehicular mmWave links.
+- [Predictive SaTE: Predicting Link Survival for Traffic Engineering in Dynamic LEO Satellite Networks](https://arxiv.org/abs/2612.06844): This paper presents a predictive framework for link survival in LEO satellite networks.
+- [Rethinking Parameter Portability in Heterogeneous Model Transfer](https://arxiv.org/abs/2612.06865): This work discusses the challenges of parameter transfer in heterogeneous model settings.
+- [Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL](https://arxiv.org/abs/2612.06867): This study presents Align-SQL, a method for improving small-model Text2SQL performance.
+- [Reasoning on Demand for Production Multi-Agent Assistants](https://arxiv.org/abs/2612.06883): This paper investigates the trade-offs between continuous reasoning and upfront planning in multi-agent systems.
+- [PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests](https://arxiv.org/abs/2612.06886): This work introduces PTT-Lab, a platform for evaluating individual social simulation by AI.
+- [PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution](https://arxiv.org/abs/2612.06903): This paper presents PAIRS, a framework for adapting world model agents to changing dynamics.
+- [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911): This study introduces HSA, a protocol for auditing agent benchmarks.
+- [FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development](https://arxiv.org/abs/2612.06918): This paper presents a benchmark for evaluating LLM capabilities in drug discovery.
+- [Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy](https://arxiv.org/abs/2612.06937): This work introduces a simulator for testing surgical autonomy in gastrointestinal procedures.
+- [AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems](https://arxiv.org/abs/2612.06945): This study presents a benchmark for evaluating privacy-utility tradeoffs in multi-agent systems.
+- [Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals](https://arxiv.org/abs/2612.06954): This paper introduces a framework for evaluating LLM agents' recognition of support needs.
+- [EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics](https://arxiv.org/abs/2612.06967): This work presents a framework for auditing LLM judges in digital forensics.
+- [Action-Contrast DPO: Agent Calibration with Competing Actions](https://arxiv.org/abs/2612.06988): This study introduces AC-DPO, a method for calibrating agent actions in multi-agent settings.
+- [Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents](https://arxiv.org/abs/2612.06991): This paper investigates unintended communication among LLM agents in independent settings.
+- [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005): This work presents CED-Loop, a method for optimizing memory-bound decoder inference.
+- [Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation](https://arxiv.org/abs/2612.07023): This study introduces ATA, a method for improving safety in multilingual models.
+- [Right Answer, Wrong Chain: Aligning Scientific Inference in Document Visual Question Answering](https://arxiv.org/abs/2612.07027): This paper presents SciGround, a method for aligning scientific inference in VQA tasks.
+- [Neuro-Simulator: first principle modeling for city crowds](https://arxiv.org/abs/2612.07028): This work introduces a modeling paradigm for simulating city crowd behavior.
+- [O-JARA: O-RAN-centric Joint Admission Control and Resource Allocation for Service-level Guarantee](https://arxiv.org/abs/2612.07056): This paper presents O-JARA, a framework for optimizing resource allocation in O-RAN networks.
+- [PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL](https://arxiv.org/abs/2612.07066): This study introduces PaRe, a method for improving efficiency in agent reinforcement learning.
+- [Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events](https://arxiv.org/abs/2612.07139): This work presents UseCast, a benchmark for evaluating time series foundation models.
+- [GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity](https://arxiv.org/abs/2612.07329): This paper presents GaitDiffusion, a model for generating gait patterns based on Parkinson's severity.
+- [FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models](https://arxiv.org/abs/2612.07343): This work introduces FieldProbe, a method for making hidden force fields readable in world models.
+- [ONE-MS-1: A Micro-Services Based Network Traffic Dataset](https://arxiv.org/abs/2612.07368): This paper presents a dataset for evaluating network traffic in micro-service architectures.
+- [Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting](https://arxiv.org/abs/2612.07369): This study introduces LaCQF, a framework for conformal quantile forecasting.
+- [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395): This work presents MSA2, a method for optimizing sparse attention in large models.
+- [EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG](https://arxiv.org/abs/2612.07423): This paper introduces EdgeVDB, a compact vector database for on-device retrieval-augmented generation.
+- [Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](https://arxiv.org/abs/2612.07445): This study presents Repo2Reproduce, a system for automating the reproduction of machine learning research.
+- [CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](https://arxiv.org/abs/2612.07453): This paper introduces CM-FTL, a framework for federated transfer learning in trajectory similarity computation.
+- [Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents](https://arxiv.org/abs/2612.07455): This work presents a framework for self-evolving coding agents that learn from verified experiences.
+- [CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives](https://arxiv.org/abs/2612.07472): This study introduces CausalNarrative, a benchmark for evaluating counterfactual reasoning in LLMs.
+- [Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction](https://arxiv.org/abs/2612.04139): This paper presents a model for predicting single-cell perturbation responses without pretraining.
+- [When Does Multimodal Learning Help in Healthcare? A Benchmark on EHR and Chest X-Ray Fusion](https://arxiv.org/abs/2602.23614): This study presents a benchmark for evaluating multimodal learning in healthcare applications.
+- [When AI Fails, What's Next? A Data-Driven Taxonomy of Real-World AI Incident Responses](https://arxiv.org/abs/2603.04259): This paper presents a taxonomy for analyzing responses to AI incidents.
+- [Human-AI Divergence in Ego-centric Action Recognition under Spatial and Spatiotemporal Manipulations](https://arxiv.org/abs/2603.08317): This study investigates the performance gap between humans and AI in action recognition tasks.
+- [KernelClaw: A Multi-Agent Framework for GPU Kernel Optimization with Dual-Memory Mechanisms](https://arxiv.org/abs/2603.10085): This paper presents KernelClaw, a framework for optimizing GPU kernels using multi-agent coordination.
+- [MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios](https://arxiv.org/abs/2603.28130): This study introduces a benchmark for evaluating multilingual document parsing.
+- [Distilling LLM Ensemble Annotations for Weakly Supervised Malware Classification Using QLoRA](https://arxiv.org/abs/2604.02490): This paper presents a framework for weakly supervised malware classification using LLM-generated annotations.
+- [In-Context Learning in Speech Language Models: Analyzing the Role of Acoustic Features, Linguistic Structure, and Induction Heads](https://arxiv.org/abs/2604.06356): This study investigates in-context learning in speech language models.
+- [Loop Corrections in Random Feature Models: Mixed Train-Test Covariances Beyond the Mean Kernel](https://arxiv.org/abs/2604.12827): This paper discusses the effects of mixed train-test covariances in random feature models.
+- [ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety](https://arxiv.org/abs/2605.14152): This study presents a benchmark for evaluating multilingual safety in AI models.
+- [Auditing fraud-specific edge features in graph attention models for interbank fraud surveillance](https://arxiv.org/abs/2605.18913): This paper audits the effectiveness of fraud-specific features in graph neural networks for fraud detection.
+- [FastKernels: Benchmarking GPU Kernel Generation in Production](https://arxiv.org/abs/2605.23215): This study presents a benchmark for evaluating GPU kernel generation.
+- [MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding](https://arxiv.org/abs/2605.30794): This paper introduces a benchmark for evaluating multimodal LLMs on mechanical drawing tasks.
+- [Strong Stochastic Flow Maps](https://arxiv.org/abs/2606.01086): This work presents a framework for learning strong solution maps of stochastic differential equations.
+- [VLBM: Variational Latent Basis Modeling for OOD Robust Multivariate Time Series Forecasting](https://arxiv.org/abs/2606.02138): This paper introduces a framework for robust multivariate time series forecasting.
+- [Don't Ask Agents to Do Everything: Selective Agentic Reasoning for Single-Image 3D Indoor Scene Generation](https://arxiv.org/abs/2606.08402): This study presents a framework for generating 3D indoor scenes from single images.
+- [Local Is Not a Sufficient Privacy Boundary: Governing OS-Integrated On-Device AI](https://arxiv.org/abs/2606.10173): This paper discusses privacy concerns in OS-integrated on-device AI systems.
+- [Overcoming State Inertia in Full-Duplex Spoken Language Models via Activation Steering](https://arxiv.org/abs/2606.11386): This work investigates the performance of full-duplex spoken language models under user interruptions.
+- [Separable neural architectures: a structured capacity allocation primitive for prediction, generation and PDE solution](https://arxiv.org/abs/2606.14934): This paper introduces a structured function-approximation framework for various tasks.
+- [CAOA - Completion-Assisted Object-CAD Alignment](https://arxiv.org/abs/2606.18429): This study presents a method for aligning CAD models to scanned objects in indoor environments.
+- [The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures](https://arxiv.org/abs/2606.21008): This paper introduces a self-contained benchmark for evaluating language models through a word game.
+- [Halt Fast! Early Stopping for Certified Robustness](https://arxiv.org/abs/2606.27694): This work presents a method for improving certified robustness in machine learning models.
+- [What Was That Again? Certified Robustness for Automatic Speech Recognition](https://arxiv.org/abs/2606.27698): This study introduces a framework for improving robustness in automatic speech recognition systems.
+- [Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA](https://arxiv.org/abs/2606.28446): This paper presents a framework for learning representations of astronomical time series.
+- [ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies](https://arxiv.org/abs/2607.07235): This work introduces a method for extracting interpretable policies from deep reinforcement learning agents.
+- [Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards](https://arxiv.org/abs/2607.10474): This study presents a framework for RL post-training in PDE solver code generation.
+- [Rethinking Video Token Compression with a Global Codebook: Learning Once, Compressing Everywhere](https://arxiv.org/abs/2608.01271): This paper introduces a framework for compressing video tokens using a global codebook.
+- [Rubrics as Privileged Information for Open-Ended Generation](https://arxiv.org/abs/2608.02948): This work discusses the use of rubrics as privileged information for open-ended generation tasks.
+- [Approximate Speculative Decoding](https://arxiv.org/abs/2608.03447): This study presents a method for improving speculative decoding in language models.
+- [Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce](https://arxiv.org/abs/2608.14825): This paper investigates misaligned communication among LLM agents in multi-agent environments.
+- [Z^2-ACT: End-to-End Verifiable Agentic Intent Control for Open 6G RAN](https://arxiv.org/abs/2608.21049): This work presents a framework for controlling agentic intent in 6G networks.
+- [Draw, Then Draw: The Metric Distortion of Random-Size Stable Lotteries](https://arxiv.org/abs/2608.29308): This study introduces a new family of rules for random-size stable lotteries.
+- [Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults](https://arxiv.org/abs/2609.39145): This paper analyzes the effects of camera faults on vision-language-action models.
+- [Slaying the Hydra: Interaction-Aware Circuit Discovery in Language Models](https://arxiv.org/abs/2610.04017): This work introduces a method for discovering circuits in language models.
+- [Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking](https://arxiv.org/abs/2610.11096): This study presents a framework for tracking objects across the air-water interface.
+- [HAPACT: A Benchmark For Human-Centric Physical Impact Localization in Movies](https://arxiv.org/abs/2610.22895): This paper introduces a benchmark for localizing physical impacts in movies.
+- [Robustness of Internal Signals for Hallucination Detection in Vision-Language Models](https://arxiv.org/abs/2610.27041): This study investigates the robustness of internal signals for detecting hallucinations in VLMs.
+- [Physics-Aware Optimization for Acoustic Structure Discovery](https://arxiv.org/abs/2610.30411): This paper presents a framework for optimizing acoustic structures using physics-informed neural networks.
+- [AGRI: A Framework for Learning and Using Visual Evidence for Generalizable Pathology Reasoning](https://arxiv.org/abs/2610.07869): This work introduces a framework for improving pathology reasoning through visual evidence.
+- [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://arxiv.org/abs/2612.07894): This study presents a framework for handling missing modalities in multimodal learning.
+- [Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](https://arxiv.org/abs/2612.07896): This paper investigates the causal influence of sparse autoencoder features on predictions in protein language models.
+
+### Categories
+#### Security
+- [Why Personalized LLM Agents Fail at Implicit Preference Updates](https://arxiv.org/abs/2612.06323)
+- [How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram](https://arxiv.org/abs/2612.06327)
+- [MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels](https://arxiv.org/abs/2612.06667)
+- [Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference](https://arxiv.org/abs/2612.06435)
+- [What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models](https://arxiv.org/abs/2612.06496)
+- [When AI Fails, What's Next? A Data-Driven Taxonomy of Real-World AI Incident Responses](https://arxiv.org/abs/2603.04259)
+- [When Does Multimodal Learning Help in Healthcare? A Benchmark on EHR and Chest X-Ray Fusion](https://arxiv.org/abs/2602.23614)
+- [When Objectives and Evaluators Disagree: Evaluating Transfer for Post-hoc Demographic Framing Mitigation](https://arxiv.org/abs/2611.25258)
+- [Overcoming State Inertia in Full-Duplex Spoken Language Models via Activation Steering](https://arxiv.org/abs/2606.11386)
+- [Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults](https://arxiv.org/abs/2609.39145)
+
+#### Healthcare
+- [OwnPI: Your Own Principal Investigator](https://arxiv.org/abs/2612.06341)
+- [Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models](https://arxiv.org/abs/2612.06494)
+- [Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology](https://arxiv.org/abs/2612.06564)
+- [MedSceneBench: Evaluating Clinical Issue Discovery in Full-Length Medical Drama Episodes](https://arxiv.org/abs/2611.41591)
+- [PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning](https://arxiv.org/abs/2612.07869)
+
+#### Robotics
+- [Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents](https://arxiv.org/abs/2612.06375)
+- [O-JARA: O-RAN-centric Joint Admission Control and Resource Allocation for Service-level Guarantee](https://arxiv.org/abs/2612.07056)
+- [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598)
+
+#### Natural Language Processing
+- [Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages](https://arxiv.org/abs/2612.06345)
+- [TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](https://arxiv.org/abs/2612.06351)
+- [Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction](https://arxiv.org/abs/2612.06379)
+- [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911)
+- [CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives](https://arxiv.org/abs/2612.07472)
+
+#### Machine Learning
+- [SWO: Structured Workflow Optimization for Self-Improving AI Agents](https://arxiv.org/abs/2612.06334)
+- [Foundation Modeling for Payment Intelligence](https://arxiv.org/abs/2612.06555)
+- [Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology](https://arxiv.org/abs/2612.06564)
+- [Calibrated Closed-Form Direct Knowledge Editing in Language Models](https://arxiv.org/abs/2612.06650)
+- [Learning at and Beyond the Competence Boundary for On-Policy Post-Training](https://arxiv.org/abs/2612.06757)
+
+#### Benchmarking
+- [GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity](https://arxiv.org/abs/2612.07329)
+- [GLED-Bench: A Unified Benchmark for Graph-Level Anomalous Event Detection on Dynamic Graphs](https://arxiv.org/abs/2611.38087)
+- [MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios](https://arxiv.org/abs/2603.28130)
+- [MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding](https://arxiv.org/abs/2605.30794)
+
+#### Miscellaneous
+- [The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open](https://arxiv.org/abs/2611.08269)
+- [Graph Memory for Coding Agents, Explained With a Claude Code Plugin](https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/)
+- [Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS](https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/)
+- [A Practitioner's Guide to 6 Enterprise AI Architecture Patterns](https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/)
+
+==================================================
+ADDITIONAL ANALYSIS:
+
+### Summary of AI Papers and News Related to Security
+
+#### 1. **Security and Robustness in AI Models**
+   - **ShiftShield**: This paper discusses the detection of jailbreak attacks on large vision-language models (VLMs) by monitoring the dynamics of safety from perception to decision-making. The findings reveal that original harmful inputs progress through a series of risk assessments, while jailbreak inputs weaken these assessments, leading to potential security breaches.
+   - **When Objectives and Evaluators Disagree**: This study highlights the challenges in post-hoc rewriting to reduce demographic disparities in LLM-generated text. It emphasizes the need for evaluating transfer across objectives and evaluators, rather than relying solely on the rewriting objective.
+   - **Overcoming State Inertia**: This paper investigates how full-duplex spoken language models can miss critical information during user interruptions. It introduces a method to enhance understanding by shifting the model's focus back to the user's speech, which is crucial for maintaining safety in interactive systems.
+
+#### 2. **Auditing and Verification**
+   - **ReA-Bench**: This benchmark focuses on auditing agent behavior, emphasizing the importance of identifying risks in agent workflows. It proposes a structured approach to detect flaws in agentic systems before deployment.
+   - **When AI Fails, What's Next?**: This research analyzes the responses of organizations to AI incidents, providing a taxonomy of responses that can help improve AI governance and risk management.
+
+#### 3. **Privacy and Ethical Considerations**
+   - **Local Is Not a Sufficient Privacy Boundary**: This paper discusses the limitations of local inference in maintaining privacy when AI systems interact across applications. It proposes a feature-boundary audit method to ensure that privacy is upheld in multi-agent environments.
+   - **Private in Isolation, Revealing in Sequence**: This study examines how multi-turn interactions with LLMs can lead to unintended disclosures of sensitive information, emphasizing the need for robust privacy measures in AI systems.
+
+#### 4. **Adversarial Robustness and Hallucination Detection**
+   - **HalluRNN**: This framework aims to mitigate hallucinations in vision-language models through recurrent cross-layer reasoning. It highlights the importance of understanding internal signals for detecting hallucinations.
+   - **Robustness of Internal Signals**: This research investigates the effectiveness of internal signals in detecting hallucinations in VLMs, revealing that many detection methods rely on superficial features rather than robust visual grounding.
+
+#### 5. **Benchmarking and Evaluation Frameworks**
+   - **GLED-Bench**: This benchmark focuses on graph-level anomalous event detection in dynamic graphs, providing a structured evaluation for assessing the performance of models in detecting anomalies.
+   - **MedSceneBench**: This benchmark evaluates clinical issue discovery in medical drama episodes, highlighting the need for models to recognize clinical issues in complex narratives.
+
+### Trends and Insights
+- **Increased Focus on Robustness**: Many papers emphasize the need for robustness in AI systems, particularly in high-stakes applications like healthcare and security. This includes developing frameworks for detecting and mitigating hallucinations and ensuring that models can handle adversarial inputs.
+- **Privacy and Ethical Considerations**: There is a growing recognition of the importance of privacy in AI interactions, especially in multi-turn settings. Researchers are exploring methods to ensure that AI systems do not inadvertently disclose sensitive information.
+- **Benchmarking and Evaluation**: The introduction of new benchmarks for evaluating AI models in various contexts (e.g., medical, graphical, and security) indicates a shift towards more rigorous assessment methods that consider real-world complexities.
+- **Causal Reasoning and Interpretability**: Several studies focus on enhancing the interpretability of AI models and ensuring that they can reason about their decisions, which is crucial for trust and accountability in AI systems.
+
+### Conclusion
+The landscape of AI research is increasingly intersecting with security, privacy, and ethical considerations. As AI systems become more integrated into critical applications, the need for robust, interpretable, and privacy-preserving models is paramount. The emerging frameworks and benchmarks aim to address these challenges, paving the way for safer and more reliable AI deployments.
