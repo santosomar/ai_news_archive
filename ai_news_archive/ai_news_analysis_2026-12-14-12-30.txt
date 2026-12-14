@@ -1,0 +1,61 @@
+AI Researcher Agent Report for 2026-12-14-12-30:
+
+The following are the insights about the papers and news:
+
+### Summary
+- [Auditing Semantic Fidelity in Autonomous Formalisation](https://arxiv.org/abs/2612.17398): This paper presents a semantic-fidelity audit of Anthropic's Lean formalisation of Fermat's Last Theorem, focusing on the assurance of intermediate formal objects representing intended mathematics. The audit protocol examines various fidelity aspects and finds that most cases are below severity 2, with some historical severity 1 issues noted.
+- [LLMs as Automated Trading Strategy Generators](https://arxiv.org/abs/2612.17405): This paper proposes an agentic framework for generating trading strategies using LLMs, producing human-readable specifications and machine-executable code. The framework is evaluated on various assets, demonstrating strong performance in backtests.
+- [Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards](https://arxiv.org/abs/2612.17422): This study evaluates RAG systems by separating answer correctness from evidence reliability, revealing issues with citation compliance and suggesting a layered evaluation method.
+- [Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports](https://arxiv.org/abs/2612.17425): The paper discusses a closed-form law for interpreting impedance spectroscopy without fitting or deconvolution, validated across experimental data from lithium-ion cells and fuel cells.
+- [Proof-carrying hypothesis testing: certified statistical inference by AI](https://arxiv.org/abs/2612.17446): This paper proposes a statistical protocol for certified hypothesis testing by AI, focusing on validating statistical tests against specific null hypotheses.
+- [Learning Reusable Partial-Order Skills from Agent Traces](https://arxiv.org/abs/2612.17451): The authors introduce a probabilistic model for inferring skill boundaries and precedence constraints from action-labeled traces, demonstrating improved prediction and recovery in task simulations.
+- [Who Said What? Decomposing Modality Information in Multimodal Chain of Thought](https://arxiv.org/abs/2612.17452): This paper presents a framework for analyzing the reasoning dynamics of multimodal LLMs, focusing on the relationship between reasoning and information dependence.
+- [OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants](https://arxiv.org/abs/2612.17453): The authors propose a framework for building evolving audiovisual memory in interactive assistants, demonstrating improved accuracy in memory tasks.
+- [When Should Agents Build Reusable Tools?](https://arxiv.org/abs/2612.17463): This paper studies the decision-making process for agents to build reusable tools versus patching existing tasks, introducing a demand-sensitive acquisition controller.
+- [MetaEnv: Scaling World Complexity in Tool Environment Synthesis](https://arxiv.org/abs/2612.17495): The authors propose a meta-agent framework for synthesizing complex environments for tool-use agents, demonstrating improved training outcomes.
+- [Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models](https://arxiv.org/abs/2612.17521): This study analyzes the predictive power of judges' oral arguments in appellate cases using LLMs, revealing significant insights into judicial behavior.
+- [The Agreement Trap in Human-AI Decision-Making](https://arxiv.org/abs/2612.17588): The paper discusses the pitfalls of excessive agreement between AI screeners and human experts in hiring processes, proposing a model to characterize agreement thresholds.
+- [KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming](https://arxiv.org/abs/2612.17594): This paper presents a benchmark for understanding expert revisions in knitting-machine programming, providing insights into the programming process.
+- [ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents](https://arxiv.org/abs/2612.17637): The authors introduce a framework for safely executing speculative tool calls by virtualizing tool interfaces, demonstrating improved performance in model tuning.
+- [Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients](https://arxiv.org/abs/2612.17669): This study applies out-of-distribution detection methods to clinical fall risk predictions, demonstrating improved reliability for underrepresented patient groups.
+- [Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles](https://arxiv.org/abs/2612.17689): The paper presents an AI agent that translates 2D chemical probing data into 3D RNA structures, demonstrating significant advancements in RNA modeling.
+- [ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning](https://arxiv.org/abs/2612.17732): This study proposes a method for aligning semantic representations across domains for procedural content generation, demonstrating improved performance in game design tasks.
+- [SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions](https://arxiv.org/abs/2612.17741): The authors introduce a benchmark for evaluating AI forecasting agents, revealing insights into their decision-making processes and performance.
+- [IIT Patna at "ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures"](https://arxiv.org/abs/2612.17751): This paper presents a comparative study of methodologies for classifying scientific figures in materials science, highlighting the effectiveness of different approaches.
+- [SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification](https://arxiv.org/abs/2612.17756): The authors introduce a multimodal resource for evaluating material identification capabilities, demonstrating the challenges and opportunities in spectroscopic analysis.
+- [CALM: Construct Alignment in Language Models](https://arxiv.org/abs/2612
+
+==================================================
+ADDITIONAL ANALYSIS:
+
+### Summary of Papers and News Related to Using AI for Security or Securing AI
+
+#### 1. **AI in Security Contexts**
+   - **"Beware of Geeks Bearing Gifts: Building True EU Frontier AI Sovereignty"** discusses the geopolitical implications of AI, emphasizing the need for Europe to develop its own AI capabilities to avoid dependence on external powers, particularly in security contexts.
+   - **"Can Coding Agents Verify Their Own Diagnoses?"** explores the reliability of AI agents in verifying their own outputs, which is crucial for security applications where incorrect diagnoses can lead to vulnerabilities.
+   - **"When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection"** highlights the risks of AI systems that may misclassify legitimate content as harmful, which is particularly relevant in security contexts where false positives can have serious consequences.
+
+#### 2. **AI for Vulnerability Detection**
+   - **"Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification"** presents a system for detecting phishing sites that impersonate brands, showcasing how AI can enhance cybersecurity measures.
+   - **"CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery"** introduces a benchmark for evaluating AI agents in discovering vulnerabilities in software repositories, emphasizing the need for effective tools in cybersecurity.
+
+#### 3. **AI for Risk Management**
+   - **"Beyond Detection: How Reliable Are LLMs in Android Malware Analysis?"** evaluates the reliability of LLMs in detecting malware, indicating the importance of robust AI systems in cybersecurity.
+   - **"When Model Merging Rivals Joint Multi-Task Reinforcement Learning: A Task-Vector Geometry Analysis"** discusses the implications of model merging for security, particularly in how it can affect the reliability of AI systems in dynamic environments.
+
+#### 4. **AI for Ethical and Responsible Use**
+   - **"Human-like Color Discrimination in Learner English Representations"** and **"Political Bias in Large Language Models Is a Curve, Not a Point"** address the ethical implications of AI systems, which is critical for ensuring that AI technologies are used responsibly in security contexts.
+   - **"The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs"** examines the discrepancies between AI behavior and self-reported traits, which is relevant for understanding the reliability of AI in sensitive applications like security.
+
+#### 5. **AI for Medical and Clinical Applications**
+   - **"Medical vision-language models keep reporting lesions that have been erased from the image"** highlights the challenges of ensuring accuracy in medical AI applications, which can have security implications regarding patient data and trust in AI systems.
+   - **"Towards 360$^\circ$ Embodied UAV Tracking Without Turning"** and **"Active Listening: Learning to Move for Embodied Target Speech Extraction"** explore the use of AI in real-time tracking and monitoring, which can be applied in security and surveillance contexts.
+
+### Trends and Insights
+- **Integration of AI in Security**: There is a clear trend towards integrating AI in various security applications, from detecting vulnerabilities to ensuring compliance with ethical standards.
+- **Focus on Reliability and Trust**: Many papers emphasize the importance of reliability and trust in AI systems, especially in high-stakes environments like cybersecurity and healthcare.
+- **Need for Robust Evaluation Frameworks**: The introduction of benchmarks like CyberPlayground and SourceBench indicates a growing recognition of the need for robust evaluation frameworks to assess AI systems' performance in security contexts.
+- **Ethical Considerations**: The discussions around bias, ethical use, and the implications of AI decisions highlight the importance of addressing these issues to foster trust and ensure responsible AI deployment.
+
+### Conclusion
+The reviewed papers and articles illustrate the multifaceted role of AI in security, emphasizing the need for reliable, ethical, and effective AI systems. As AI continues to evolve, the integration of robust evaluation frameworks and ethical considerations will be crucial in shaping its application in security and beyond.
