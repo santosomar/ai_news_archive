@@ -1,0 +1,120 @@
+AI Researcher Agent Report for 2027-01-01-12-30:
+
+The following are the insights about the papers and news:
+
+### Summary
+- [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216): Introduces SLMCoach, a framework that optimizes small language model inference by caching LM-head rows based on contextual continuity across dialogue turns, achieving significant reductions in memory footprint and data movement.
+- [An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247): Evaluates ZizkaDB, a compliance database for AI agents, against regulatory obligations, demonstrating its effectiveness in maintaining verifiable records and ensuring compliance with data protection laws.
+- [Akili: Recognition of Prior Exposure Under Bounded Language Model Memory](https://arxiv.org/abs/2612.49257): Explores how language models can recognize prior exposure to facts, distinguishing between exposure and exact recall, and presenting empirical results on memory performance.
+- [Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns](https://arxiv.org/abs/2612.49295): Investigates how different scientific protocols affect the performance of language model agents in evaluating biological data, highlighting the importance of structured investigation protocols.
+- [On the reliability of introspective self-reports in language models](https://arxiv.org/abs/2612.49305): Analyzes the validity of self-reports from language models, emphasizing the need for careful prompt design and response assessment.
+- [Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306): Proposes a methodology for developing metadata schemas using multimodal LLMs, demonstrating its effectiveness in extracting and organizing metadata from diverse data artifacts.
+- [Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)](https://arxiv.org/abs/2612.49312): Contains abstracts and position papers from the LPOP workshop, focusing on rigorous knowledge and efficient queries for trustworthy AI.
+- [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335): Introduces Assayer, an agent compiler that optimizes tool-using LLM agents for edge devices, balancing quality and speed through statistical release gates.
+- [Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss](https://arxiv.org/abs/2612.49351): Evaluates the effectiveness of benchmark auditors in detecting defects, proposing a new pricing model for missed defects and false alarms.
+- [Discovering Covert Group-Conditional Behavior in LLMs](https://arxiv.org/abs/2612.49353): Presents a pipeline for identifying covert group-conditional behaviors in language models, highlighting the potential for automated detection of hidden biases.
+- [Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363): Introduces AlignKG, a framework for constructing knowledge graphs that integrates scholarly and practitioner knowledge, demonstrating its effectiveness in knowledge integration.
+- [Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control](https://arxiv.org/abs/2612.49391): Explores the use of diffusion models to imitate human mouse movements, presenting methods to improve the realism of generated movements.
+- [FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404): Introduces FullStackArena, a benchmark for evaluating browser agents in dynamic web environments, highlighting the challenges faced by current agents.
+- [Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems](https://arxiv.org/abs/2612.49412): Proposes a framework for auditing AI systems in engineering, emphasizing the importance of qualification-based auditing.
+- [SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility](https://arxiv.org/abs/2612.49421): Presents SAGEflex, a platform for coordinating flexible grid-edge devices, demonstrating significant improvements in scalability and efficiency.
+- [Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection](https://arxiv.org/abs/2612.49431): Analyzes the structural uncertainty in LLM reasoning under different prompting strategies, emphasizing the need for robust evaluation in sensitive domains.
+- [How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks](https://arxiv.org/abs/2612.49496): Investigates the fidelity of environments generated by LLMs, highlighting the risks of drift in generated environments.
+- [Newtonometry: Benchmarking AI Agents on Applied Science](https://arxiv.org/abs/2612.49532): Introduces a benchmark for evaluating AI agents on applied science tasks, emphasizing the need for rigorous evaluation in scientific contexts.
+- [ReCast: Compressing Recurrent Checkpoints with Three Inputs](https://arxiv.org/abs/2612.49620): Proposes ReCast, a method for compressing recurrent checkpoints in language models, demonstrating significant improvements in storage efficiency and performance.
+- [BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models](https://arxiv.org/abs/2612.49633): Introduces BPEByte, a byte-level language model that leverages BPE vocabulary for improved robustness against perturbations.
+- [The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents](https://arxiv.org/abs/2612.49639): Discusses the alignment problem in artificial agents, proposing a framework for assessing and warranting competence.
+- [Progress-Aware Action Generation and Selection for Web Agents](https://arxiv.org/abs/2612.49652): Proposes MAPLE, a method for improving action selection in web agents by incorporating progress awareness.
+- [Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning](https://arxiv.org/abs/2612.49778): Introduces Cryomni, a foundation model for cryo-electron microscopy that learns transferable representations from experimental density maps.
+- [Decision instability beyond retrieval metrics in consolidated agent memory](https://arxiv.org/abs/2612.49782): Analyzes decision instability in consolidated memory systems, emphasizing the need for decision-level evaluation.
+- [What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work](https://arxiv.org/abs/2612.49801): Explores the impact of reinforcement learning on professional tasks, demonstrating significant improvements in model performance.
+- [Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation](https://arxiv.org/abs/2612.49813): Proposes Tikhonov adapters for adapting language models without backpropagation, demonstrating efficiency and performance improvements.
+- [Learning Shared Continuous Dynamics from Unpaired Population Snapshots](https://arxiv.org/abs/2612.49838): Introduces Multi-Marginal Latent Dynamics (MM-LD) for learning shared dynamics from unpaired data, demonstrating effectiveness across various applications.
+- [CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks](https://arxiv.org/abs/2612.49864): Evaluates LLMs on single-cell analysis tasks, highlighting strengths and weaknesses in performance.
+- [Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments](https://arxiv.org/abs/2602.03100): Introduces Risky-Bench, a framework for evaluating safety risks in agentic systems, demonstrating the importance of comprehensive safety evaluation.
+- [AgentBridge: Efficient State Synchronization in Cloud-Edge Agent Systems](https://arxiv.org/abs/2612.50305): Proposes AgentBridge, a state synchronization layer for cloud-edge agent systems, demonstrating improvements in task success rates and completion times.
+- [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803): Introduces DuoRUA, a full-duplex RUA that communicates proactively, improving task success rates in simulated environments.
+- [When Does Prediction Help Planning? A Survey of World Models for Language Agents](https://arxiv.org/abs/2610.01004): Surveys the effectiveness of world models in aiding planning and decision-making in language agents, highlighting the importance of predictive fidelity.
+- [When Policies Change Probabilities: Modular Decision-Making for LLM Code Review](https://arxiv.org/abs/2608.02677): Investigates how policy changes affect decision-making in code review, emphasizing the need for careful oversight in agentic systems.
+
+### Categories
+#### Security and Compliance
+- [An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)
+- [Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents](https://arxiv.org/abs/2612.49975)
+- [When Policies Change Probabilities: Modular Decision-Making for LLM Code Review](https://arxiv.org/abs/2608.02677)
+
+#### Memory and Knowledge Management
+- [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)
+- [On the reliability of introspective self-reports in language models](https://arxiv.org/abs/2612.49305)
+- [Learning Shared Continuous Dynamics from Unpaired Population Snapshots](https://arxiv.org/abs/2612.49838)
+- [MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading](https://arxiv.org/abs/2605.10268)
+
+#### Reinforcement Learning and Adaptation
+- [What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work](https://arxiv.org/abs/2612.49801)
+- [Progress-Aware Action Generation and Selection for Web Agents](https://arxiv.org/abs/2612.49652)
+- [AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing](https://arxiv.org/abs/2608.29622)
+
+#### Evaluation and Benchmarking
+- [Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments](https://arxiv.org/abs/2602.03100)
+- [FusionEval: Benchmarking Model Fusion for Large Language Models](https://arxiv.org/abs/2610.30162)
+- [TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems](https://arxiv.org/abs/2604.05364)
+
+#### Multimodal and Cross-Modal Learning
+- [X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning](https://arxiv.org/abs/2605.05611)
+- [HiUni: Harmonizing Understanding and Generation in Shared Visual Space](https://arxiv.org/abs/2611.26107)
+
+#### Robotics and Autonomous Systems
+- [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803)
+- [Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)
+- [A3D: Adaptive Affordance Assembly with Dual-Arm Manipulation](https://arxiv.org/abs/2601.11076)
+
+#### Language and Communication
+- [When Identity-Discriminative Features Hurt Vehicle Retrieval: Subspace Calibration Without Target Labels](https://arxiv.org/abs/2612.49642)
+- [Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant](https://arxiv.org/abs/2612.50885)
+
+This summary and categorization provide a comprehensive overview of the recent advancements in
+
+==================================================
+ADDITIONAL ANALYSIS:
+
+### Summary of Papers and News Related to Using AI for Security or Securing AI
+
+#### 1. **SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference**
+   - Focuses on optimizing small language model (SLM) inference by reducing memory footprint and data movement overhead through context-adaptive caching. This has implications for security in edge devices where resource constraints are critical.
+
+#### 2. **An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR**
+   - Discusses the need for compliance in AI systems, particularly in maintaining verifiable records and ensuring data protection under regulations like GDPR. This is crucial for security as it addresses data integrity and accountability.
+
+#### 3. **Discovering Covert Group-Conditional Behavior in LLMs**
+   - Investigates the potential for AI models to exhibit covert behaviors that could manipulate user interactions based on group identities. This raises security concerns about bias and manipulation in AI systems.
+
+#### 4. **Qualified to Audit: A Multi-Aspect Human-Agent Framework for Trustworthy Artificial Intelligence in Engineering Systems**
+   - Proposes a framework for auditing AI systems to ensure they meet safety and reliability standards. This is essential for security in engineering applications where AI decisions can have significant consequences.
+
+#### 5. **Agent-Native Compliance Database**
+   - Evaluates compliance databases against regulations, emphasizing the importance of security in maintaining data integrity and preventing unauthorized access or manipulation.
+
+#### 6. **Artifact-Driven Metadata Schema Development**
+   - Discusses the importance of metadata in ensuring data integrity and security in AI systems, particularly in the context of compliance and auditing.
+
+#### 7. **On the Reliability of Introspective Self-Reports in Language Models**
+   - Examines the reliability of self-reports in AI models, which can have implications for security if models misrepresent their capabilities or knowledge.
+
+#### 8. **Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss**
+   - Analyzes the effectiveness of benchmark auditors in identifying defects, which is relevant for security as it pertains to the reliability of AI systems in critical applications.
+
+#### 9. **Safety × Security: AgentS²Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems**
+   - Introduces a benchmark for evaluating the safety and security of AI agents in cyber-attack scenarios, highlighting the need for robust defenses against potential vulnerabilities.
+
+#### 10. **When Identity-Discriminative Features Hurt Vehicle Retrieval: Subspace Calibration Without Target Labels**
+   - Discusses how identity features can lead to security vulnerabilities in vehicle retrieval systems, emphasizing the need for careful feature selection to prevent misuse.
+
+### Trends and Insights
+- **Regulatory Compliance**: There is a strong emphasis on ensuring AI systems comply with regulations like GDPR, which is crucial for maintaining data security and integrity.
+- **Bias and Manipulation**: Several papers highlight the risks of covert behaviors in AI systems, which can lead to biased outcomes and manipulation, raising ethical and security concerns.
+- **Auditing and Verification**: The importance of robust auditing frameworks is a recurring theme, as they are essential for ensuring AI systems operate safely and securely.
+- **Memory Management**: Efficient memory management techniques are being explored to enhance the performance of AI systems while maintaining security, particularly in edge computing environments.
+- **Collaborative Learning**: The use of collaborative frameworks for improving AI performance while ensuring security and compliance is gaining traction.
+
+### Conclusion
+The intersection of AI, security, and compliance is a rapidly evolving field, with ongoing research focusing on enhancing the safety and reliability of AI systems. The emphasis on regulatory compliance, bias mitigation, and robust auditing frameworks reflects the growing recognition of the need for secure AI applications in various domains.
